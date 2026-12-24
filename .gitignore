@@ -1,0 +1,5 @@
+maintenance_logbook.db
+.streamlit/secrets.toml
+__pycache__/
+.venv/
+.env
